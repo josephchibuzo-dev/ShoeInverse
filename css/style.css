@@ -1,0 +1,146 @@
+/* ===========================
+   RESET & ROOT VARIABLES
+=========================== */
+
+*, 
+*::before, 
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --color-black: #0a0a0a;
+    --color-dark: #1a1008;
+    --color-gold: #c9a84c;
+    --color-gold-light: #e2c27d;
+    --color-tan: #8B5E3C;
+    --color-white: #ffffff;
+    --color-offwhite: #f5f0eb;
+    --color-grey: #a0998f;
+
+    --font-heading: 'Cormorant Garamond', serif;
+    --font-body: 'Jost', sans-serif;
+
+    --transition: all 0.3s ease;
+    --shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--color-black);
+    color: var(--color-offwhite);
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+/* ===========================
+   GLOBAL STYLES
+=========================== */
+
+.gold-text {
+    color: var(--color-gold);
+}
+
+.logo-accent {
+    color: var(--color-gold);
+}
+
+.section-header {
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto 60px auto;
+}
+
+.section-subtitle {
+    font-family: var(--font-body);
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--color-gold);
+    margin-bottom: 12px;
+}
+
+.section-title {
+    font-family: var(--font-heading);
+    font-size: 3rem;
+    font-weight: 400;
+    line-height: 1.2;
+    color: var(--color-offwhite);
+    margin-bottom: 20px;
+}
+
+.section-description {
+    font-family: var(--font-body);
+    font-size: 1rem;
+    font-weight: 300;
+    color: var(--color-grey);
+    line-height: 1.8;
+}
+
+/* ===========================
+   BUTTONS
+=========================== */
+
+.btn-primary {
+    display: inline-block;
+    padding: 14px 36px;
+    background-color: var(--color-gold);
+    color: var(--color-black);
+    font-family: var(--font-body);
+    font-size: 0.8rem;
+    font-weight: 500;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    border: 2px solid var(--color-gold);
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.btn-primary:hover {
+    background-color: transparent;
+    color: var(--color-gold);
+}
+
+.btn-secondary {
+    display: inline-block;
+    padding: 14px 36px;
+    background-color: transparent;
+    color: var(--color-offwhite);
+    font-family: var(--font-body);
+    font-size: 0.8rem;
+    font-weight: 500;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    border: 2px solid var(--color-offwhite);
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.btn-secondary:hover {
+    background-color: var(--color-offwhite);
+    color: var(--color-black);
+}
