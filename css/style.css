@@ -828,7 +828,6 @@ ul {
     position: relative;
     width: 100%;
     height: 50vh;
-    background-image: url('../images/page-hero-collections.jpg');
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
@@ -1035,4 +1034,593 @@ ul {
     color: var(--color-grey);
     letter-spacing: 2px;
     text-transform: uppercase;
+}
+
+/* Page Specific Hero Images */
+.collections-page-hero {
+    background-image: url('../images/page-hero-collections.jpg');
+}
+
+.craftsmanship-page-hero {
+    background-image: url('../images/page-hero-craftsmanship.jpg');
+}
+
+.custom-page-hero {
+    background-image: url('../images/page-hero-custom.jpg');
+}
+
+.contact-page-hero {
+    background-image: url('../images/page-hero-contact.jpg');
+}
+
+/* ===========================
+   BRAND STORY
+=========================== */
+
+.brand-story {
+    display: flex;
+    align-items: center;
+    gap: 80px;
+    padding: 120px 60px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.story-content {
+    flex: 1;
+    max-width: 540px;
+}
+
+.story-text {
+    font-family: var(--font-body);
+    font-size: 1rem;
+    font-weight: 300;
+    color: var(--color-grey);
+    line-height: 1.9;
+    margin-bottom: 24px;
+}
+
+.story-image {
+    flex: 1;
+    height: 600px;
+    overflow: hidden;
+    position: relative;
+}
+
+.story-image::before {
+    content: '';
+    position: absolute;
+    top: 20px;
+    right: -20px;
+    width: 100%;
+    height: 100%;
+    border: 2px solid var(--color-gold);
+    z-index: -1;
+    transition: var(--transition);
+}
+
+.brand-story:hover .story-image::before {
+    top: 12px;
+    right: -12px;
+}
+
+.story-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.brand-story:hover .story-image img {
+    transform: scale(1.04);
+}
+
+/* ===========================
+   PROCESS SECTION
+=========================== */
+
+.process-section {
+    padding: 120px 60px;
+    background-color: var(--color-dark);
+}
+
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 60px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.process-step {
+    position: relative;
+    padding: 40px;
+    border: 1px solid rgba(201, 168, 76, 0.1);
+    transition: var(--transition);
+    overflow: hidden;
+}
+
+.process-step:hover {
+    border-color: rgba(201, 168, 76, 0.4);
+    transform: translateY(-6px);
+}
+
+.step-number {
+    position: absolute;
+    top: -20px;
+    right: 20px;
+    font-family: var(--font-heading);
+    font-size: 8rem;
+    font-weight: 600;
+    color: rgba(201, 168, 76, 0.06);
+    line-height: 1;
+    pointer-events: none;
+    transition: var(--transition);
+}
+
+.process-step:hover .step-number {
+    color: rgba(201, 168, 76, 0.1);
+}
+
+.step-image {
+    height: 240px;
+    overflow: hidden;
+    margin-bottom: 28px;
+}
+
+.step-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.process-step:hover .step-image img {
+    transform: scale(1.06);
+}
+
+.step-title {
+    font-family: var(--font-heading);
+    font-size: 2rem;
+    font-weight: 400;
+    color: var(--color-offwhite);
+    margin-bottom: 16px;
+    position: relative;
+    padding-bottom: 16px;
+}
+
+.step-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 40px;
+    height: 1px;
+    background-color: var(--color-gold);
+    transition: var(--transition);
+}
+
+.process-step:hover .step-title::after {
+    width: 80px;
+}
+
+.step-description {
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    font-weight: 300;
+    color: var(--color-grey);
+    line-height: 1.9;
+}
+
+/* ===========================
+   MATERIALS SECTION
+=========================== */
+
+.materials-section {
+    padding: 120px 60px;
+    background-color: var(--color-black);
+}
+
+.materials-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.material-card {
+    padding: 40px 30px;
+    border: 1px solid rgba(201, 168, 76, 0.1);
+    text-align: center;
+    transition: var(--transition);
+    position: relative;
+    overflow: hidden;
+}
+
+.material-card::before {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: var(--color-gold);
+    transition: var(--transition);
+}
+
+.material-card:hover {
+    border-color: rgba(201, 168, 76, 0.3);
+    transform: translateY(-6px);
+}
+
+.material-card:hover::before {
+    width: 100%;
+}
+
+.material-icon {
+    font-size: 2rem;
+    color: var(--color-gold);
+    margin-bottom: 20px;
+    display: block;
+}
+
+.material-name {
+    font-family: var(--font-heading);
+    font-size: 1.4rem;
+    font-weight: 400;
+    color: var(--color-offwhite);
+    margin-bottom: 16px;
+}
+
+.material-description {
+    font-family: var(--font-body);
+    font-size: 0.85rem;
+    font-weight: 300;
+    color: var(--color-grey);
+    line-height: 1.9;
+}
+
+/* ===========================
+   CRAFT QUOTE
+=========================== */
+
+.craft-quote {
+    padding: 120px 60px;
+    background-color: var(--color-dark);
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.craft-quote::before {
+    content: '❝';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 30rem;
+    color: rgba(201, 168, 76, 0.03);
+    font-family: var(--font-heading);
+    pointer-events: none;
+    line-height: 1;
+}
+
+.craft-quote-content {
+    position: relative;
+    z-index: 2;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.quote-mark {
+    font-family: var(--font-heading);
+    font-size: 5rem;
+    color: var(--color-gold);
+    line-height: 1;
+    margin-bottom: 24px;
+    opacity: 0.8;
+}
+
+.craft-quote-text {
+    font-family: var(--font-heading);
+    font-size: 2.4rem;
+    font-weight: 300;
+    font-style: italic;
+    color: var(--color-offwhite);
+    line-height: 1.5;
+    margin-bottom: 32px;
+}
+
+.quote-author {
+    font-family: var(--font-body);
+    font-size: 0.8rem;
+    font-weight: 500;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--color-gold);
+    font-style: normal;
+}
+
+/* Custom Orders CSS  */
+/* ===========================
+   HOW IT WORKS
+=========================== */
+
+.how-it-works {
+    padding: 120px 60px;
+    background-color: var(--color-black);
+}
+
+.steps-row {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 0;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.how-step {
+    flex: 1;
+    text-align: center;
+    padding: 40px 40px;
+    position: relative;
+    transition: var(--transition);
+}
+
+.how-step:hover {
+    transform: translateY(-6px);
+}
+
+.how-step-number {
+    font-family: var(--font-heading);
+    font-size: 6rem;
+    font-weight: 600;
+    color: rgba(201, 168, 76, 0.08);
+    line-height: 1;
+    margin-bottom: -20px;
+    transition: var(--transition);
+}
+
+.how-step:hover .how-step-number {
+    color: rgba(201, 168, 76, 0.15);
+}
+
+.how-step-icon {
+    font-size: 1.2rem;
+    color: var(--color-gold);
+    margin-bottom: 20px;
+    display: block;
+}
+
+.how-step-title {
+    font-family: var(--font-heading);
+    font-size: 1.8rem;
+    font-weight: 400;
+    color: var(--color-offwhite);
+    margin-bottom: 16px;
+}
+
+.how-step-description {
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    font-weight: 300;
+    color: var(--color-grey);
+    line-height: 1.9;
+}
+
+.how-step-divider {
+    font-size: 2rem;
+    color: rgba(201, 168, 76, 0.3);
+    padding-top: 80px;
+    flex-shrink: 0;
+    letter-spacing: 4px;
+}
+
+/* ===========================
+   CUSTOMIZABLE SECTION
+=========================== */
+
+.customizable-section {
+    padding: 120px 60px;
+    background-color: var(--color-dark);
+}
+
+.customizable-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.customizable-card {
+    padding: 40px 30px;
+    border: 1px solid rgba(201, 168, 76, 0.1);
+    transition: var(--transition);
+    position: relative;
+    overflow: hidden;
+}
+
+.customizable-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 2px;
+    height: 0;
+    background-color: var(--color-gold);
+    transition: var(--transition);
+}
+
+.customizable-card:hover {
+    border-color: rgba(201, 168, 76, 0.3);
+    transform: translateY(-6px);
+}
+
+.customizable-card:hover::before {
+    height: 100%;
+}
+
+.customizable-icon {
+    font-size: 1.8rem;
+    color: var(--color-gold);
+    margin-bottom: 20px;
+    display: block;
+}
+
+.customizable-title {
+    font-family: var(--font-heading);
+    font-size: 1.4rem;
+    font-weight: 400;
+    color: var(--color-offwhite);
+    margin-bottom: 14px;
+}
+
+.customizable-description {
+    font-family: var(--font-body);
+    font-size: 0.85rem;
+    font-weight: 300;
+    color: var(--color-grey);
+    line-height: 1.9;
+}
+
+/* ===========================
+   ORDER SECTION
+=========================== */
+
+.order-section {
+    padding: 120px 60px;
+    background-color: var(--color-black);
+}
+
+.order-container {
+    display: grid;
+    grid-template-columns: 1fr 1.6fr;
+    gap: 80px;
+    max-width: 1200px;
+    margin: 0 auto;
+    align-items: start;
+}
+
+.order-description {
+    font-family: var(--font-body);
+    font-size: 1rem;
+    font-weight: 300;
+    color: var(--color-grey);
+    line-height: 1.9;
+    margin-bottom: 36px;
+}
+
+.order-highlights {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 40px;
+}
+
+.order-highlight {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    font-weight: 400;
+    color: var(--color-offwhite);
+    letter-spacing: 1px;
+}
+
+/* ===========================
+   ORDER FORM
+=========================== */
+
+.order-form-wrapper {
+    background-color: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(201, 168, 76, 0.15);
+    padding: 50px;
+}
+
+.order-form {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-label {
+    font-family: var(--font-body);
+    font-size: 0.7rem;
+    font-weight: 500;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--color-gold);
+}
+
+.form-input {
+    width: 100%;
+    padding: 14px 18px;
+    background-color: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(201, 168, 76, 0.2);
+    color: var(--color-offwhite);
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    font-weight: 300;
+    outline: none;
+    transition: var(--transition);
+    appearance: none;
+}
+
+.form-input::placeholder {
+    color: rgba(160, 153, 143, 0.5);
+}
+
+.form-input:focus {
+    border-color: var(--color-gold);
+    background-color: rgba(201, 168, 76, 0.04);
+}
+
+.form-select {
+    cursor: pointer;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23c9a84c' stroke-width='1.5' fill='none'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 18px center;
+    background-color: rgba(255, 255, 255, 0.04);
+    padding-right: 44px;
+    color: var(--color-offwhite);
+}
+
+.form-select option {
+    background-color: #1a1008;
+    color: var(--color-offwhite);
+    padding: 10px;
+}
+
+.form-textarea {
+    resize: vertical;
+    min-height: 140px;
+    line-height: 1.7;
+}
+
+.form-submit {
+    width: 100%;
+    padding: 16px;
+    font-size: 0.8rem;
+    margin-top: 8px;
+    border: none;
+    cursor: pointer;
 }
